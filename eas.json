@@ -1,0 +1,23 @@
+{
+  "cli": {
+    "version": ">= 16.32.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "development-device": {
+      "ios": {
+        "env": {
+          "CI": "1",
+          "NPM_CONFIG_CACHE": "false"
+        },
+        "cache": {
+          "disabled": true
+        }
+      }
+    }
+  }
+}
